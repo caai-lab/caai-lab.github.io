@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>News &amp; Events — CAAI</title>
     <meta name="description"
-        content="CAAI news: lab founder Gurpreet Singh has a paper accepted at an IEEE-organised International Conference 2026 under his university affiliation, nineteen new researchers join, and a live feed of AI research news.">
+        content="CAAI news: lab founder Gurpreet Singh selected as a Student Volunteer at ACM SIGGRAPH Asia 2026 in Kuala Lumpur, Malaysia, IEEE conference paper acceptance, nineteen new researchers, and a live feed of AI research news.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://api.rss2json.com" crossorigin>
@@ -15,6 +15,7 @@
         rel="stylesheet">
     <link rel="stylesheet" href="landing.css">
     <link rel="stylesheet" href="pages.css">
+    <link rel="stylesheet" href="siggraph-news.css">
     <!-- Set before first paint so reveal-on-scroll never flashes unstyled content,
          and so a failed script leaves the page visible rather than blank. -->
     <script>document.documentElement.classList.add('js');</script>
@@ -33,7 +34,7 @@
                 </span>
             </a>
 
-            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
                 <span></span><span></span>
             </button>
 
@@ -81,14 +82,16 @@
         <div class="marquee" aria-hidden="true" style="border-top: 0;">
             <div class="marquee__track">
                 <div class="marquee__group">
-                    <span>Breaking</span><span>Gurpreet Singh — paper accepted, IEEE International Conference
-                        2026</span><span>Scopus indexed</span><span>19 researchers joined 9 August</span>
-                    <span>4 projects running</span>
+                    <span>Feature</span><span>Gurpreet Singh — Student Volunteer, SIGGRAPH Asia 2026</span>
+                    <span>Kuala Lumpur, Malaysia · 1–4 December 2026</span>
+                    <span>IEEE International Conference 2026 (Scopus)</span>
+                    <span>19 researchers joined 9 August</span>
                 </div>
                 <div class="marquee__group">
-                    <span>Breaking</span><span>Gurpreet Singh — paper accepted, IEEE International Conference
-                        2026</span><span>Scopus indexed</span><span>19 researchers joined 9 August</span>
-                    <span>4 projects running</span>
+                    <span>Feature</span><span>Gurpreet Singh — Student Volunteer, SIGGRAPH Asia 2026</span>
+                    <span>Kuala Lumpur, Malaysia · 1–4 December 2026</span>
+                    <span>IEEE International Conference 2026 (Scopus)</span>
+                    <span>19 researchers joined 9 August</span>
                 </div>
             </div>
         </div>
@@ -98,81 +101,96 @@
             <div class="shell">
                 <div class="story" data-reveal>
                     <div>
-                        <span class="story__flag">Breaking · 10 August 2026</span>
+                        <span class="story__flag">Feature · 1–4 December 2026</span>
 
-                        <h2>Gurpreet Singh’s paper accepted at IEEE International Conference <em>2026</em>.</h2>
+                        <h2>Gurpreet Singh selected as Student Volunteer at SIGGRAPH Asia <em>2026</em>.</h2>
 
-                        <p><strong>Gurpreet Singh</strong>, founder and research mentor of CAAI, has had a paper
-                            accepted for the International Conference 2026 organised by the IEEE. The proceedings
-                            are indexed in Scopus.</p>
+                        <p><strong>Gurpreet Singh</strong>, founder and research mentor of CAAI, was selected for the
+                            <strong>ACM SIGGRAPH Asia 2026 Student Volunteer Program</strong>, held from
+                            1 to 4 December 2026 at the Kuala Lumpur Convention Centre in Kuala Lumpur, Malaysia.</p>
 
-                        <p>The paper is his own work and is published under his university affiliation, not the
-                            lab’s — CAAI claims no credit for it. We are marking it here because he is a member of
-                            this lab, and because it is the standard of work the people he mentors are being pointed
-                            towards.</p>
+                        <p>Convened under the conference theme <em>“Weaving the Future,”</em> the 19th edition of
+                            SIGGRAPH Asia brought together researchers, computer graphics pioneers, and interactive
+                            systems scholars from across the globe. Serving within the Student Volunteer cohort places
+                            lab leadership directly inside technical sessions, demonstrations, and international
+                            scholarly exchange — bringing conference standards and perspectives back to CAAI’s
+                            researchers.</p>
 
                         <dl class="story__meta">
                             <div>
-                                <dt>Author</dt>
+                                <dt>Member</dt>
                                 <dd>Gurpreet Singh</dd>
                             </div>
                             <div>
+                                <dt>Program</dt>
+                                <dd>Student Volunteer · ACM SIGGRAPH Asia</dd>
+                            </div>
+                            <div>
                                 <dt>Venue</dt>
-                                <dd>International Conference 2026 · IEEE</dd>
+                                <dd>Kuala Lumpur Convention Centre, Malaysia</dd>
                             </div>
                             <div>
-                                <dt>Affiliation</dt>
-                                <dd>Author’s university</dd>
-                            </div>
-                            <div>
-                                <dt>Indexing</dt>
-                                <dd>Scopus</dd>
+                                <dt>Dates</dt>
+                                <dd>1–4 December 2026</dd>
                             </div>
                         </dl>
 
                         <div class="cta__actions" style="margin-top: 32px;">
-                            <a class="btn btn--light" href="publications.html">All publications <span
-                                    class="arrow">→</span></a>
+                            <a class="btn btn--light" href="#siggraph-highlights">Photo highlights <span
+                                    class="arrow">↓</span></a>
                             <a class="btn btn--light"
-                                href="https://scholar.google.com/citations?user=5OrupV0AAAAJ&amp;hl=ko" target="_blank"
-                                rel="noopener">Google Scholar</a>
+                                href="https://asia.siggraph.org/2026/program/student-volunteers/" target="_blank"
+                                rel="noopener">SIGGRAPH Asia SV Program</a>
                         </div>
                     </div>
 
-                    <figure class="seal fig-invert">
-                        <svg viewBox="0 0 300 300" role="img" aria-label="Acceptance seal">
-                            <defs>
-                                <path id="sealArc"
-                                    d="M150 150 m -104 0 a 104 104 0 1 1 208 0 a 104 104 0 1 1 -208 0" />
-                            </defs>
+                    <figure class="sv-credential" aria-label="SIGGRAPH Asia 2026 Student Volunteer official recognition">
+                        <div class="sv-credential__head">
+                            <picture>
+                                <source srcset="assets/logos/siggraph-asia-2026-horizontal.webp" type="image/webp">
+                                <img class="sv-credential__logo"
+                                    src="assets/logos/siggraph-asia-2026-horizontal.png"
+                                    alt="SIGGRAPH Asia 2026 Kuala Lumpur official logo"
+                                    width="2001" height="765"
+                                    fetchpriority="high">
+                            </picture>
+                            <img class="sv-credential__badge-icon"
+                                src="assets/logos/siggraph-sv-icon.png"
+                                alt=""
+                                width="150" height="150">
+                        </div>
 
-                            <!-- burst -->
-                            <g class="seal-burst" style="transform-box: fill-box; transform-origin: center;">
-                                <path d="M150 8 v18 M150 274 v18 M8 150 h18 M274 150 h18
-                                         M50 50 l13 13 M237 237 l13 13 M250 50 l-13 13 M63 237 l-13 13" />
-                            </g>
+                        <div class="sv-credential__body">
+                            <p class="sv-credential__kicker">ACM SIGGRAPH Asia · 19th Edition</p>
+                            <p class="sv-credential__title">Student Volunteer <em>Cohort 2026</em></p>
+                            <p class="sv-credential__place">Kuala Lumpur Convention Centre (KLCC) · Kuala Lumpur,
+                                Malaysia</p>
+                        </div>
 
-                            <circle class="seal-ring seal-ring--dashed" cx="150" cy="150" r="132" />
-                            <circle class="seal-ring" cx="150" cy="150" r="118" />
+                        <dl class="sv-credential__facts">
+                            <div>
+                                <dt>Conference Theme</dt>
+                                <dd>Weaving the Future</dd>
+                            </div>
+                            <div>
+                                <dt>Contribution</dt>
+                                <dd>Technical &amp; Program Operations</dd>
+                            </div>
+                            <div>
+                                <dt>Schedule</dt>
+                                <dd>1–4 December 2026</dd>
+                            </div>
+                            <div>
+                                <dt>Host City</dt>
+                                <dd>Kuala Lumpur, MY</dd>
+                            </div>
+                        </dl>
 
-                            <text class="seal-text">
-                                <textPath href="#sealArc" startOffset="25%" text-anchor="middle">
-                                    IEEE · International Conference 2026
-                                </textPath>
-                            </text>
-                            <text class="seal-text">
-                                <textPath href="#sealArc" startOffset="75%" text-anchor="middle">
-                                    Scopus Indexed
-                                </textPath>
-                            </text>
-
-                            <g class="seal-stamp">
-                                <circle class="seal-body" cx="150" cy="150" r="84" />
-                                <path class="seal-check" d="M118 152 l20 21 l45 -48" />
-                                <text class="seal-word" x="150" y="118" text-anchor="middle">Accepted</text>
-                                <text class="seal-sub" x="150" y="206" text-anchor="middle">Individual Author</text>
-                            </g>
-                        </svg>
+                        <div class="sv-credential__foot">
+                            <span>Official event credentials</span>
+                            <a class="sv-credential__link" href="https://asia.siggraph.org/2026/" target="_blank"
+                                rel="noopener">asia.siggraph.org/2026 →</a>
+                        </div>
                     </figure>
                 </div>
             </div>
@@ -188,6 +206,243 @@
                 <p class="masthead__lede" data-reveal>
                     What the lab is doing, who has just joined, and what the wider field published this week.
                 </p>
+            </div>
+        </section>
+
+        <!-- ============ SIGGRAPH Asia 2026 Photo Highlights ============ -->
+        <section class="shell sa-highlights" id="siggraph-highlights">
+            <div class="sa-highlights__head" data-reveal>
+                <div>
+                    <p class="eyebrow eyebrow--plain">Kuala Lumpur · 1–4 December 2026</p>
+                    <h2>Inside SIGGRAPH Asia <em>2026</em>.</h2>
+                    <div class="sa-highlights__logos">
+                        <img class="sa-highlights__logo-mark"
+                            src="assets/logos/siggraph-asia-2026-symbol.png"
+                            alt="SIGGRAPH Asia 2026 Kuala Lumpur emblem"
+                            width="270" height="270"
+                            loading="lazy">
+                        <span class="sa-highlights__credit-pill">Photo Credit: SIGGRAPH Asia 2026</span>
+                    </div>
+                </div>
+                <p class="sa-highlights__intro">
+                    Official photographs from the Student Volunteers Program, Opening Plenary, Technical Papers
+                    Fast-Forward, and Exhibition Poster Sessions at the Kuala Lumpur Convention Centre. Select any
+                    plate to inspect the full-resolution frame.
+                </p>
+            </div>
+
+            <!-- Featured wide cohort photograph -->
+            <figure class="sa-featured" data-reveal>
+                <button type="button" class="sa-card__trigger"
+                    data-lightbox-src="assets/siggraph-2026/sa26-sv-cohort-1600.jpg"
+                    data-lightbox-alt="SIGGRAPH Asia 2026 Student Volunteers cohort seated in the Kuala Lumpur Convention Centre auditorium holding SV 26 balloons."
+                    data-lightbox-caption="Student Volunteers Cohort — Plenary Auditorium assembly ahead of conference opening at Kuala Lumpur Convention Centre.">
+                    <div class="sa-media">
+                        <picture>
+                            <source
+                                srcset="assets/siggraph-2026/sa26-sv-cohort-800.webp 800w, assets/siggraph-2026/sa26-sv-cohort-1600.webp 1600w"
+                                sizes="(max-width: 960px) 100vw, 1180px"
+                                type="image/webp">
+                            <img
+                                src="assets/siggraph-2026/sa26-sv-cohort-1600.jpg"
+                                srcset="assets/siggraph-2026/sa26-sv-cohort-800.jpg 800w, assets/siggraph-2026/sa26-sv-cohort-1600.jpg 1600w"
+                                sizes="(max-width: 960px) 100vw, 1180px"
+                                alt="SIGGRAPH Asia 2026 Student Volunteers cohort seated in the Kuala Lumpur Convention Centre auditorium holding SV 26 balloons."
+                                width="1600" height="1067"
+                                loading="lazy">
+                        </picture>
+                    </div>
+                    <figcaption class="sa-caption">
+                        <span class="sa-caption__tag">Day 0 · Student Volunteers Cohort</span>
+                        <p class="sa-caption__text">The international SIGGRAPH Asia 2026 Student Volunteers cohort
+                            assembled in the Plenary Auditorium ahead of conference opening at Kuala Lumpur Convention
+                            Centre.</p>
+                        <p class="sa-caption__credit">Photo Credit: SIGGRAPH Asia 2026</p>
+                    </figcaption>
+                </button>
+            </figure>
+
+            <!-- Balanced 6-plate academic & SV gallery -->
+            <div class="sa-grid" data-reveal>
+                <figure class="sa-card">
+                    <button type="button" class="sa-card__trigger"
+                        data-lightbox-src="assets/siggraph-2026/sa26-sv-duty-1600.jpg"
+                        data-lightbox-alt="Five SIGGRAPH Asia 2026 Student Volunteers in blue and red batik shirts holding Computer Animation Festival signs outside the Plenary Hall."
+                        data-lightbox-caption="Student Volunteers in conference batik uniforms coordinating attendee flow outside the Plenary Hall Auditorium.">
+                        <div class="sa-media">
+                            <picture>
+                                <source
+                                    srcset="assets/siggraph-2026/sa26-sv-duty-800.webp 800w, assets/siggraph-2026/sa26-sv-duty-1600.webp 1600w"
+                                    sizes="(max-width: 620px) 100vw, (max-width: 960px) 50vw, 380px"
+                                    type="image/webp">
+                                <img
+                                    src="assets/siggraph-2026/sa26-sv-duty-800.jpg"
+                                    srcset="assets/siggraph-2026/sa26-sv-duty-800.jpg 800w, assets/siggraph-2026/sa26-sv-duty-1600.jpg 1600w"
+                                    sizes="(max-width: 620px) 100vw, (max-width: 960px) 50vw, 380px"
+                                    alt="Five SIGGRAPH Asia 2026 Student Volunteers in blue and red batik shirts holding Computer Animation Festival signs outside the Plenary Hall."
+                                    width="800" height="533"
+                                    loading="lazy">
+                            </picture>
+                        </div>
+                        <figcaption class="sa-caption">
+                            <span class="sa-caption__tag">Student Volunteers · Operations</span>
+                            <p class="sa-caption__text">Volunteers in conference batik attire guiding delegates outside
+                                the Plenary Hall Auditorium for the Computer Animation Festival.</p>
+                            <p class="sa-caption__credit">Photo Credit: SIGGRAPH Asia 2026</p>
+                        </figcaption>
+                    </button>
+                </figure>
+
+                <figure class="sa-card">
+                    <button type="button" class="sa-card__trigger"
+                        data-lightbox-src="assets/siggraph-2026/sa26-opening-plenary-1600.jpg"
+                        data-lightbox-alt="Conference Chair Frank Guan speaking at the SIGGRAPH Asia 2026 Opening Ceremony before a full auditorium at KLCC."
+                        data-lightbox-caption="Opening Ceremony address at Kuala Lumpur Convention Centre exploring the conference theme: Spirit of connections, forward-looking vision, and linkage with local culture.">
+                        <div class="sa-media">
+                            <picture>
+                                <source
+                                    srcset="assets/siggraph-2026/sa26-opening-plenary-800.webp 800w, assets/siggraph-2026/sa26-opening-plenary-1600.webp 1600w"
+                                    sizes="(max-width: 620px) 100vw, (max-width: 960px) 50vw, 380px"
+                                    type="image/webp">
+                                <img
+                                    src="assets/siggraph-2026/sa26-opening-plenary-800.jpg"
+                                    srcset="assets/siggraph-2026/sa26-opening-plenary-800.jpg 800w, assets/siggraph-2026/sa26-opening-plenary-1600.jpg 1600w"
+                                    sizes="(max-width: 620px) 100vw, (max-width: 960px) 50vw, 380px"
+                                    alt="Conference Chair Frank Guan speaking at the SIGGRAPH Asia 2026 Opening Ceremony before a full auditorium at KLCC."
+                                    width="800" height="534"
+                                    loading="lazy">
+                            </picture>
+                        </div>
+                        <figcaption class="sa-caption">
+                            <span class="sa-caption__tag">Opening Plenary · KLCC</span>
+                            <p class="sa-caption__text">Opening Ceremony address on connection, forward-looking vision,
+                                and local Malaysian heritage at the Plenary Theatre.</p>
+                            <p class="sa-caption__credit">Photo Credit: SIGGRAPH Asia 2026</p>
+                        </figcaption>
+                    </button>
+                </figure>
+
+                <figure class="sa-card">
+                    <button type="button" class="sa-card__trigger"
+                        data-lightbox-src="assets/siggraph-2026/sa26-technical-papers-1600.jpg"
+                        data-lightbox-alt="Packed Plenary Hall audience during the SIGGRAPH Asia 2026 Technical Papers Fast-Forward session."
+                        data-lightbox-caption="Full Plenary Hall during the Technical Papers Fast-Forward session showcasing peer-reviewed graphics and visual computing research.">
+                        <div class="sa-media">
+                            <picture>
+                                <source
+                                    srcset="assets/siggraph-2026/sa26-technical-papers-800.webp 800w, assets/siggraph-2026/sa26-technical-papers-1600.webp 1600w"
+                                    sizes="(max-width: 620px) 100vw, (max-width: 960px) 50vw, 380px"
+                                    type="image/webp">
+                                <img
+                                    src="assets/siggraph-2026/sa26-technical-papers-800.jpg"
+                                    srcset="assets/siggraph-2026/sa26-technical-papers-800.jpg 800w, assets/siggraph-2026/sa26-technical-papers-1600.jpg 1600w"
+                                    sizes="(max-width: 620px) 100vw, (max-width: 960px) 50vw, 380px"
+                                    alt="Packed Plenary Hall audience during the SIGGRAPH Asia 2026 Technical Papers Fast-Forward session."
+                                    width="800" height="533"
+                                    loading="lazy">
+                            </picture>
+                        </div>
+                        <figcaption class="sa-caption">
+                            <span class="sa-caption__tag">Technical Papers · Fast-Forward</span>
+                            <p class="sa-caption__text">Researchers filling the Plenary Hall for the Technical Papers
+                                Fast-Forward previews.</p>
+                            <p class="sa-caption__credit">Photo Credit: SIGGRAPH Asia 2026</p>
+                        </figcaption>
+                    </button>
+                </figure>
+
+                <figure class="sa-card">
+                    <button type="button" class="sa-card__trigger"
+                        data-lightbox-src="assets/siggraph-2026/sa26-klcc-podium-1600.jpg"
+                        data-lightbox-alt="Researcher presenting technical work at the Kuala Lumpur Convention Centre podium bearing the SIGGRAPH Asia 2026 emblem."
+                        data-lightbox-caption="Technical Communications presentation at the Kuala Lumpur Convention Centre podium.">
+                        <div class="sa-media">
+                            <picture>
+                                <source
+                                    srcset="assets/siggraph-2026/sa26-klcc-podium-800.webp 800w, assets/siggraph-2026/sa26-klcc-podium-1600.webp 1600w"
+                                    sizes="(max-width: 620px) 100vw, (max-width: 960px) 50vw, 380px"
+                                    type="image/webp">
+                                <img
+                                    src="assets/siggraph-2026/sa26-klcc-podium-800.jpg"
+                                    srcset="assets/siggraph-2026/sa26-klcc-podium-800.jpg 800w, assets/siggraph-2026/sa26-klcc-podium-1600.jpg 1600w"
+                                    sizes="(max-width: 620px) 100vw, (max-width: 960px) 50vw, 380px"
+                                    alt="Researcher presenting technical work at the Kuala Lumpur Convention Centre podium bearing the SIGGRAPH Asia 2026 emblem."
+                                    width="800" height="533"
+                                    loading="lazy">
+                            </picture>
+                        </div>
+                        <figcaption class="sa-caption">
+                            <span class="sa-caption__tag">Technical Sessions · KLCC</span>
+                            <p class="sa-caption__text">Speaker delivering a technical talk at the Kuala Lumpur
+                                Convention Centre podium.</p>
+                            <p class="sa-caption__credit">Photo Credit: SIGGRAPH Asia 2026</p>
+                        </figcaption>
+                    </button>
+                </figure>
+
+                <figure class="sa-card">
+                    <button type="button" class="sa-card__trigger"
+                        data-lightbox-src="assets/siggraph-2026/sa26-poster-session-1600.jpg"
+                        data-lightbox-alt="Conference delegates discussing scientific posters along the SIGGRAPH Asia 2026 exhibition gallery."
+                        data-lightbox-caption="Academic Poster Session — scholars exchanging methods and results in the KLCC Exhibition Hall.">
+                        <div class="sa-media">
+                            <picture>
+                                <source
+                                    srcset="assets/siggraph-2026/sa26-poster-session-800.webp 800w, assets/siggraph-2026/sa26-poster-session-1600.webp 1600w"
+                                    sizes="(max-width: 620px) 100vw, (max-width: 960px) 50vw, 380px"
+                                    type="image/webp">
+                                <img
+                                    src="assets/siggraph-2026/sa26-poster-session-800.jpg"
+                                    srcset="assets/siggraph-2026/sa26-poster-session-800.jpg 800w, assets/siggraph-2026/sa26-poster-session-1600.jpg 1600w"
+                                    sizes="(max-width: 620px) 100vw, (max-width: 960px) 50vw, 380px"
+                                    alt="Conference delegates discussing scientific posters along the SIGGRAPH Asia 2026 exhibition gallery."
+                                    width="800" height="534"
+                                    loading="lazy">
+                            </picture>
+                        </div>
+                        <figcaption class="sa-caption">
+                            <span class="sa-caption__tag">Posters · Scholarly Exchange</span>
+                            <p class="sa-caption__text">Attendees and authors examining peer-reviewed posters across
+                                visual computing and graphics.</p>
+                            <p class="sa-caption__credit">Photo Credit: SIGGRAPH Asia 2026</p>
+                        </figcaption>
+                    </button>
+                </figure>
+
+                <figure class="sa-card">
+                    <button type="button" class="sa-card__trigger"
+                        data-lightbox-src="assets/siggraph-2026/sa26-sv-ceremony-1600.jpg"
+                        data-lightbox-alt="Student Volunteers Program closing assembly at Kuala Lumpur Convention Centre showing Welcome to the SV Program and Weaving the Future signage."
+                        data-lightbox-caption="Student Volunteers Program closing ceremony at Kuala Lumpur Convention Centre under the theme Weaving the Future.">
+                        <div class="sa-media">
+                            <picture>
+                                <source
+                                    srcset="assets/siggraph-2026/sa26-sv-ceremony-800.webp 800w, assets/siggraph-2026/sa26-sv-ceremony-1600.webp 1600w"
+                                    sizes="(max-width: 620px) 100vw, (max-width: 960px) 50vw, 380px"
+                                    type="image/webp">
+                                <img
+                                    src="assets/siggraph-2026/sa26-sv-ceremony-800.jpg"
+                                    srcset="assets/siggraph-2026/sa26-sv-ceremony-800.jpg 800w, assets/siggraph-2026/sa26-sv-ceremony-1600.jpg 1600w"
+                                    sizes="(max-width: 620px) 100vw, (max-width: 960px) 50vw, 380px"
+                                    alt="Student Volunteers Program closing assembly at Kuala Lumpur Convention Centre showing Welcome to the SV Program and Weaving the Future signage."
+                                    width="800" height="533"
+                                    loading="lazy">
+                            </picture>
+                        </div>
+                        <figcaption class="sa-caption">
+                            <span class="sa-caption__tag">SV Program · Closing Assembly</span>
+                            <p class="sa-caption__text">Closing reflection for the 2026 Student Volunteers cohort at
+                                Kuala Lumpur Convention Centre.</p>
+                            <p class="sa-caption__credit">Photo Credit: SIGGRAPH Asia 2026</p>
+                        </figcaption>
+                    </button>
+                </figure>
+            </div>
+
+            <div class="sa-highlights__foot" data-reveal>
+                <span>All official conference photographs published with required attribution — Photo Credit: SIGGRAPH
+                    Asia 2026.</span>
+                <a class="link-quiet" href="gallery.html">Lab photo gallery <span class="arrow">→</span></a>
             </div>
         </section>
 
@@ -314,6 +569,13 @@
 
                 <div data-reveal>
                     <div class="entry">
+                        <div class="entry__date">August 2026</div>
+                        <div class="entry__title">Gurpreet Singh’s paper accepted at the IEEE-organised International
+                            Conference 2026 under his university affiliation.</div>
+                        <div class="entry__note">Proceedings indexed in Scopus · Individual author</div>
+                    </div>
+
+                    <div class="entry">
                         <div class="entry__date">December 2025</div>
                         <div class="entry__title">Team members attended The European AI Conference 2025.</div>
                     </div>
@@ -396,6 +658,22 @@
 
     </main>
 
+    <!-- ============ Native Photo Lightbox ============ -->
+    <dialog class="sa-lightbox" id="sa-lightbox" closedby="any" aria-labelledby="sa-lightbox-caption">
+        <div class="sa-lightbox__frame">
+            <img class="sa-lightbox__img" id="sa-lightbox-img" src="" alt="">
+            <div class="sa-lightbox__bar">
+                <div class="sa-lightbox__meta">
+                    <p class="sa-lightbox__caption" id="sa-lightbox-caption"></p>
+                    <p class="sa-lightbox__credit">Photo Credit: SIGGRAPH Asia 2026</p>
+                </div>
+                <form method="dialog">
+                    <button type="submit" class="sa-lightbox__close">Close</button>
+                </form>
+            </div>
+        </div>
+    </dialog>
+
     <!-- ============ Footer ============ -->
     <footer class="site-footer">
         <div class="shell">
@@ -436,7 +714,7 @@
             </div>
 
             <div class="footer-base">
-                <span>© 2025 Center for Applied Artificial Intelligence</span>
+                <span>© 2026 Center for Applied Artificial Intelligence</span>
                 <span>All rights reserved</span>
             </div>
         </div>

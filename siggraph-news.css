@@ -1,0 +1,433 @@
+/* ==========================================================================
+   CAAI News — SIGGRAPH Asia 2026 Feature & Photo Highlights
+   Loaded after landing.css and pages.css; uses their cream/ink token system.
+   ========================================================================== */
+
+/* ---------- Lead-story conference credential plate ---------- */
+
+.sv-credential {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid rgba(239, 234, 223, 0.24);
+  padding: clamp(22px, 2.8vw, 30px);
+  display: grid;
+  gap: 18px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.34);
+}
+
+.sv-credential__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding-block-end: 16px;
+  border-block-end: 1px solid var(--rule);
+}
+
+.sv-credential__logo {
+  display: block;
+  inline-size: min(210px, 74%);
+  block-size: auto;
+}
+
+.sv-credential__badge-icon {
+  display: block;
+  inline-size: 34px;
+  block-size: 34px;
+  flex-shrink: 0;
+  opacity: 0.85;
+}
+
+.sv-credential__body {
+  display: grid;
+  gap: 6px;
+}
+
+.sv-credential__kicker {
+  margin: 0;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.sv-credential__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: clamp(23px, 2.2vw, 28px);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.sv-credential__title em {
+  font-style: italic;
+  font-variation-settings: 'SOFT' 40, 'WONK' 1;
+}
+
+.sv-credential__place {
+  margin: 2px 0 0;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+
+.sv-credential__facts {
+  margin: 0;
+  padding-block-start: 14px;
+  border-block-start: 1px solid var(--rule);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 16px;
+}
+
+.sv-credential__facts dt {
+  font-size: 9.5px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin-block-end: 3px;
+}
+
+.sv-credential__facts dd {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 14.5px;
+  line-height: 1.3;
+  color: var(--ink);
+}
+
+.sv-credential__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-block-start: 14px;
+  border-block-start: 1px solid var(--rule);
+  font-size: 11.5px;
+  color: var(--ink-3);
+}
+
+.sv-credential__link {
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.sv-credential__link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ---------- Photo Highlights Editorial Section ---------- */
+
+.sa-highlights {
+  padding-block: clamp(52px, 6vw, 88px);
+  border-block-end: 1px solid var(--rule);
+}
+
+.sa-highlights__head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: clamp(20px, 4vw, 56px);
+  align-items: end;
+  margin-block-end: clamp(28px, 4vw, 44px);
+}
+
+.sa-highlights__head h2 {
+  margin: 14px 0 0;
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: clamp(28px, 3.2vw, 42px);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+}
+
+.sa-highlights__head h2 em {
+  font-style: italic;
+  font-variation-settings: 'SOFT' 40, 'WONK' 1;
+}
+
+.sa-highlights__intro {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--ink-2);
+}
+
+.sa-highlights__logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 20px;
+  margin-block-start: 18px;
+}
+
+.sa-highlights__logo-mark {
+  display: block;
+  block-size: 36px;
+  inline-size: auto;
+}
+
+.sa-highlights__credit-pill {
+  font-size: 10.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  padding: 6px 12px;
+  border: 1px solid var(--rule);
+}
+
+/* Lead wide plate */
+.sa-featured {
+  margin: 0 0 clamp(22px, 2.8vw, 32px);
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  transition: border-color 0.45s var(--ease);
+}
+
+.sa-featured:hover {
+  border-color: var(--ink);
+}
+
+.sa-card__trigger {
+  display: block;
+  inline-size: 100%;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+  text-align: start;
+  color: inherit;
+  font: inherit;
+}
+
+.sa-card__trigger:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.sa-media {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 3 / 2;
+  background: var(--ink);
+}
+
+.sa-featured .sa-media {
+  aspect-ratio: 16 / 9;
+}
+
+.sa-media img {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  transition: transform 0.55s var(--ease);
+}
+
+.sa-card__trigger:hover .sa-media img,
+.sa-card__trigger:focus-visible .sa-media img {
+  transform: scale(1.025);
+}
+
+.sa-caption {
+  padding: 18px 20px 20px;
+  display: grid;
+  gap: 6px;
+}
+
+.sa-featured .sa-caption {
+  padding: 20px 24px 22px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px 24px;
+}
+
+.sa-caption__tag {
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.sa-caption__text {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--ink-2);
+}
+
+.sa-featured .sa-caption__text {
+  font-size: 15.5px;
+  flex: 1 1 420px;
+}
+
+.sa-caption__credit {
+  margin: 4px 0 0;
+  font-size: 11.5px;
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+
+/* 3x2 / 2x3 balanced grid */
+.sa-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(18px, 2.2vw, 26px);
+}
+
+.sa-card {
+  margin: 0;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  display: grid;
+  grid-template-rows: auto 1fr;
+  transition: border-color 0.45s var(--ease), transform 0.45s var(--ease);
+}
+
+.sa-card:hover {
+  border-color: var(--ink);
+  transform: translateY(-2px);
+}
+
+.sa-highlights__foot {
+  margin-block-start: 26px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  font-size: 13px;
+  color: var(--ink-3);
+}
+
+/* ---------- Native Lightbox Dialog ---------- */
+
+dialog.sa-lightbox {
+  margin: auto;
+  padding: 0;
+  border: 1px solid rgba(239, 234, 223, 0.22);
+  background: var(--ink);
+  color: var(--on-ink);
+  max-inline-size: min(92vw, 1080px);
+  max-block-size: 92dvh;
+  overflow: hidden;
+  box-shadow: 0 32px 90px rgba(0, 0, 0, 0.65);
+}
+
+dialog.sa-lightbox::backdrop {
+  background: rgba(22, 19, 15, 0.86);
+  backdrop-filter: blur(4px);
+}
+
+.sa-lightbox__frame {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  max-block-size: 92dvh;
+}
+
+.sa-lightbox__img {
+  display: block;
+  inline-size: 100%;
+  max-block-size: calc(92dvh - 96px);
+  object-fit: contain;
+  background: #0e0c09;
+}
+
+.sa-lightbox__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 16px 22px;
+  border-block-start: 1px solid rgba(239, 234, 223, 0.14);
+}
+
+.sa-lightbox__meta {
+  display: grid;
+  gap: 3px;
+  min-inline-size: 0;
+}
+
+.sa-lightbox__caption {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.45;
+  color: var(--on-ink);
+}
+
+.sa-lightbox__credit {
+  margin: 0;
+  font-size: 12px;
+  color: var(--on-ink-mute);
+}
+
+.sa-lightbox__close {
+  flex-shrink: 0;
+  appearance: none;
+  border: 1px solid rgba(239, 234, 223, 0.35);
+  background: transparent;
+  color: var(--on-ink);
+  font: inherit;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.sa-lightbox__close:hover,
+.sa-lightbox__close:focus-visible {
+  background: var(--on-ink);
+  color: var(--ink);
+}
+
+/* ---------- Responsive & Accessibility ---------- */
+
+@media (max-width: 960px) {
+  .sa-highlights__head {
+    grid-template-columns: 1fr;
+  }
+
+  .sa-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .sa-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sa-featured .sa-media {
+    aspect-ratio: 3 / 2;
+  }
+
+  .sv-credential__facts {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sa-media img,
+  .sa-card,
+  .sa-featured {
+    transition: none;
+  }
+
+  .sa-card__trigger:hover .sa-media img,
+  .sa-card__trigger:focus-visible .sa-media img,
+  .sa-card:hover {
+    transform: none;
+  }
+}

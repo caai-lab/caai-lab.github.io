@@ -1,12 +1,46 @@
-/* CAAI — live AI intelligence feed
-   Loaded only on news.html. Three things keep it fast:
-     1. it does not fetch until the section is near the viewport
-     2. all feeds are requested in parallel, not one after another
-     3. results are cached in sessionStorage, so a second visit is instant
-   No images are fetched — the list is text, which is what makes it quick. */
+/* CAAI — news.html behaviours
+   1. SIGGRAPH Asia 2026 photo highlights lightbox (<dialog>)
+   2. Live AI intelligence feed (lazy, parallel, sessionStorage-cached) */
 
 (function () {
     'use strict';
+
+    /* ---------- 1. Photo lightbox ---------- */
+
+    var dialog = document.getElementById('sa-lightbox');
+    var lbImg = document.getElementById('sa-lightbox-img');
+    var lbCaption = document.getElementById('sa-lightbox-caption');
+    var lastTrigger = null;
+
+    if (dialog && lbImg && lbCaption && typeof dialog.showModal === 'function') {
+        var triggers = document.querySelectorAll('.sa-card__trigger[data-lightbox-src]');
+        triggers.forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                lastTrigger = btn;
+                lbImg.src = btn.getAttribute('data-lightbox-src') || '';
+                lbImg.alt = btn.getAttribute('data-lightbox-alt') || '';
+                lbCaption.textContent = btn.getAttribute('data-lightbox-caption') || '';
+                dialog.showModal();
+            });
+        });
+
+        // Fallback light-dismiss for browsers without native `closedby="any"` support.
+        dialog.addEventListener('click', function (e) {
+            if (e.target === dialog) {
+                dialog.close();
+            }
+        });
+
+        dialog.addEventListener('close', function () {
+            lbImg.removeAttribute('src');
+            if (lastTrigger && typeof lastTrigger.focus === 'function') {
+                lastTrigger.focus();
+                lastTrigger = null;
+            }
+        });
+    }
+
+    /* ---------- 2. Live AI intelligence feed ---------- */
 
     var FEEDS = [
         { name: 'OpenAI', url: 'https://openai.com/news/rss.xml' },
@@ -24,8 +58,6 @@
     var list = document.getElementById('ai-feed');
     var status = document.getElementById('feed-status');
     if (!list) return;
-
-    /* ---------- helpers ---------- */
 
     function strip(htmlText, max) {
         var d = document.createElement('div');
@@ -67,8 +99,6 @@
                 });
             });
     }
-
-    /* ---------- rendering ---------- */
 
     function render(items) {
         if (!items.length) {
@@ -126,8 +156,6 @@
         }
     }
 
-    /* ---------- cache ---------- */
-
     function readCache() {
         try {
             var raw = sessionStorage.getItem(CACHE_KEY);
@@ -143,8 +171,6 @@
             sessionStorage.setItem(CACHE_KEY, JSON.stringify({ at: Date.now(), items: items }));
         } catch (e) { /* storage full or blocked — not worth failing over */ }
     }
-
-    /* ---------- load ---------- */
 
     var started = false;
 
