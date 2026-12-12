@@ -4,69 +4,160 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CAAI: Center for Applied Artificial Intelligence - Japan Visit Gallery</title>
+    <title>Visit to Japan 2024 — CAAI</title>
+    <meta name="description" content="Photos from CAAI's 2024 academic exchange and research visit to Japan.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Lato:wght@300;400;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Inter:wght@400;500&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="landing.css">
+    <link rel="stylesheet" href="pages.css">
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 
-<body>
+<body class="page">
 
-    <header>
-        <div class="container">
-            <div class="header-content">
-                <div class="logo-section">
-                    <img src="caai cropped.jpg" alt="CAAI Logo">
-                    <div class="title-section">
-                        <h1>CAAI</h1>
-                        <p>Center for Applied Artificial Intelligence</p>
-                    </div>
-                </div>
-                <nav>
-                    <a href="index.html">News & Notices</a>
-                    <a href="members.html">Members</a>
-                    <a href="projects.html">Research</a>
-                    <a href="publications.html">Publications</a>
-                    <a href="other.html">Resources</a>
-                </nav>
-            </div>
+    <!-- ============ Header ============ -->
+    <header class="site-header is-solid" id="site-header">
+        <div class="shell header-inner">
+            <a class="brand" href="index.html">
+                <img class="brand__mark" src="caai cropped.jpg" alt="">
+                <span>
+                    <span class="brand__name">CAAI</span>
+                    <span class="brand__sub">Center for Applied Artificial Intelligence</span>
+                </span>
+            </a>
+
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span><span></span>
+            </button>
+
+            <nav class="nav" id="nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li>
+                        <a href="about.html">About <span class="caret">▼</span></a>
+                        <ul class="submenu">
+                            <li><a href="about.html">About the Lab</a></li>
+                            <li><a href="join-us.html">Join Us</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="projects.html">Research <span class="caret">▼</span></a>
+                        <ul class="submenu">
+                            <li><a href="projects.html">Research Projects</a></li>
+                            <li><a href="research-areas.html">Research Areas</a></li>
+                            <li><a href="resources.html">Datasets &amp; Code</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="members.html">People <span class="caret">▼</span></a>
+                        <ul class="submenu">
+                            <li><a href="members.html">Current Team</a></li>
+                            <li><a href="members.html#alumni">Alumni</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="news.html" class="is-active">Happenings <span class="caret">▼</span></a>
+                        <ul class="submenu">
+                            <li><a href="news.html">News &amp; Events</a></li>
+                            <li><a href="gallery.html">Photo Gallery</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="publications.html">Publications</a></li>
+                </ul>
+            </nav>
         </div>
     </header>
 
-    <div class="page-intro">
-        <div class="container">
-            <h2>Gallery: Visit to Japan 2024</h2>
-            <p>Highlights from our academic exchange and research visit.</p>
-        </div>
-    </div>
+    <main>
 
-    <section>
-        <div class="container">
-            <div class="gallery-grid">
-                <div class="gallery-item"><img src="IMG_1366.jpg" alt="Japan Visit Image 1"></div>
-                <div class="gallery-item"><img src="IMG_1368.jpg" alt="Japan Visit Image 2"></div>
-                <div class="gallery-item"><img src="IMG_1369.jpg" alt="Japan Visit Image 3"></div>
-                <div class="gallery-item"><img src="IMG_1370.jpg" alt="Japan Visit Image 4"></div>
-                <div class="gallery-item"><img src="IMG_1372.jpg" alt="Japan Visit Image 5"></div>
-                <div class="gallery-item"><img src="IMG_1375.jpg" alt="Japan Visit Image 6"></div>
-                <div class="gallery-item"><img src="IMG_1377.jpg" alt="Japan Visit Image 7"></div>
-                <div class="gallery-item"><img src="IMG_1379.jpg" alt="Japan Visit Image 8"></div>
-                <div class="gallery-item"><img src="IMG_1386.jpg" alt="Japan Visit Image 9"></div>
+        <!-- ============ Masthead ============ -->
+        <section class="masthead">
+            <div class="shell masthead__inner">
+                <div data-reveal>
+                    <p class="eyebrow eyebrow--plain">Gallery</p>
+                    <h1>Visit to Japan, <em>2024</em>.</h1>
+                </div>
+                <p class="masthead__lede" data-reveal>
+                    Highlights from our academic exchange and research visit.
+                </p>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <footer>
-        <div class="container">
-            <p>&copy; 2025 Center for Applied Artificial Intelligence (CAAI). All rights reserved. | <a
-                    href="mailto:admission@thekoreancad.com" style="color: #bbb; text-decoration: underline;">Contact
-                    Us</a></p>
+        <!-- ============ Photos ============ -->
+        <section class="shell" style="padding-bottom: clamp(72px, 10vw, 140px);">
+            <div class="gallery-grid" data-reveal>
+                <figure class="gallery-item"><img src="IMG_1366.jpg" alt="Japan visit — group photo" loading="lazy">
+                </figure>
+                <figure class="gallery-item"><img src="IMG_1368.jpg" alt="Japan visit — conference session"
+                        loading="lazy"></figure>
+                <figure class="gallery-item"><img src="IMG_1369.jpg" alt="Japan visit — campus walk" loading="lazy">
+                </figure>
+                <figure class="gallery-item"><img src="IMG_1370.jpg" alt="Japan visit — discussion with researchers"
+                        loading="lazy"></figure>
+                <figure class="gallery-item"><img src="IMG_1372.jpg" alt="Japan visit — sightseeing" loading="lazy">
+                </figure>
+                <figure class="gallery-item"><img src="IMG_1375.jpg" alt="Japan visit — lab tour" loading="lazy"></figure>
+                <figure class="gallery-item"><img src="IMG_1377.jpg" alt="Japan visit — panel session" loading="lazy">
+                </figure>
+                <figure class="gallery-item"><img src="IMG_1379.jpg" alt="Japan visit — presentation" loading="lazy">
+                </figure>
+                <figure class="gallery-item"><img src="IMG_1386.jpg" alt="Japan visit — city visit" loading="lazy">
+                </figure>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============ Footer ============ -->
+    <footer class="site-footer">
+        <div class="shell">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-brand__name">CAAI</div>
+                    <p>Center for Applied Artificial Intelligence — a guided research lab operating under
+                        The Korean Academy.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Research</h4>
+                    <ul>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="research-areas.html">Areas</a></li>
+                        <li><a href="publications.html">Publications</a></li>
+                        <li><a href="resources.html">Datasets &amp; Code</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Lab</h4>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="members.html">People</a></li>
+                        <li><a href="news.html">News &amp; Events</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="mailto:admission@thekoreancad.com">admission@thekoreancad.com</a></li>
+                        <li><a href="join-us.html">Apply to the lab</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-base">
+                <span>© 2025 Center for Applied Artificial Intelligence</span>
+                <span>All rights reserved</span>
+            </div>
         </div>
     </footer>
 
+    <script src="landing.js"></script>
 </body>
 
 </html>

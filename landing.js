@@ -12,13 +12,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const hero = document.querySelector('.hero');
 
     if (header && hero) {
-        const onScroll = () => {
-            const threshold = hero.offsetHeight - header.offsetHeight;
-            header.classList.toggle('is-solid', window.scrollY > threshold);
-        };
-        onScroll();
-        window.addEventListener('scroll', onScroll, { passive: true });
-        window.addEventListener('resize', onScroll);
+        /* The hero is light, so the header starts solid and stays solid. */
+        header.classList.add('is-solid');
     }
 
     /* ---------- Mobile navigation ---------- */

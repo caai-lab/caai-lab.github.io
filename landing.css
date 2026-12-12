@@ -5,22 +5,26 @@
    ============================================================ */
 
 :root {
-    /* Cream paper, never pure white */
-    --cream: #F4F0E6;
-    --cream-2: #EDE8DA;
-    --cream-3: #E4DECE;
-    --paper: #FBF9F3;
+    /* Academic paper — crisp off-white, never pure white */
+    --cream: #FBFBF8;
+    --cream-2: #F2F1EB;
+    --cream-3: #E8E6DD;
+    --paper: #FFFFFF;
 
-    /* Ink, never pure black */
-    --ink: #16130F;
-    --ink-2: #3E3830;
-    --ink-3: #7B7367;
-    --ink-4: #A79F91;
+    /* Deep navy ink, never pure black */
+    --ink: #1C2B3A;
+    --ink-2: #3A4756;
+    --ink-3: #68737F;
+    --ink-4: #9AA3AC;
 
-    --rule: rgba(22, 19, 15, 0.14);
-    --rule-soft: rgba(22, 19, 15, 0.08);
-    --on-ink: #EFEADF;
-    --on-ink-mute: rgba(239, 234, 223, 0.62);
+    /* Scholarly crimson accent */
+    --accent: #8C1D18;
+    --accent-soft: rgba(140, 29, 24, 0.08);
+
+    --rule: rgba(28, 43, 58, 0.16);
+    --rule-soft: rgba(28, 43, 58, 0.09);
+    --on-ink: #F2EFE7;
+    --on-ink-mute: rgba(242, 239, 231, 0.62);
 
     --font-display: 'Fraunces', 'Crimson Text', Georgia, 'Times New Roman', serif;
     --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
@@ -85,12 +89,12 @@ a {
 }
 
 ::selection {
-    background: var(--ink);
-    color: var(--cream);
+    background: var(--accent);
+    color: var(--on-ink);
 }
 
 :focus-visible {
-    outline: 2px solid var(--ink);
+    outline: 2px solid var(--accent);
     outline-offset: 3px;
 }
 
@@ -196,12 +200,12 @@ a {
 
 .btn:hover {
     background: var(--ink);
-    color: var(--cream);
+    color: var(--on-ink);
 }
 
 .btn--solid {
     background: var(--ink);
-    color: var(--cream);
+    color: var(--on-ink);
 }
 
 .btn--solid:hover {
@@ -243,7 +247,8 @@ a {
 }
 
 .link-quiet:hover {
-    border-bottom-color: var(--ink);
+    border-bottom-color: var(--accent);
+    color: var(--accent);
     gap: 14px;
 }
 
@@ -273,7 +278,7 @@ a {
 }
 
 .site-header.is-solid {
-    background: rgba(244, 240, 230, 0.88);
+    background: rgba(251, 251, 248, 0.9);
     -webkit-backdrop-filter: saturate(180%) blur(14px);
     backdrop-filter: saturate(180%) blur(14px);
     color: var(--ink);
@@ -468,31 +473,32 @@ a {
     min-height: 100vh;
     min-height: 100svh;
     display: flex;
-    align-items: flex-end;
-    background: var(--ink);
+    align-items: center;
+    background: var(--cream);
     overflow: hidden;
+    padding-top: var(--header-h);
 }
 
 .hero__media {
     position: absolute;
-    inset: 0;
+    inset: 0 0 0 42%;
 }
 
 .hero__media video {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    /* Strips all colour out of the footage — keeps the page monochrome */
-    filter: grayscale(1) contrast(1.06) brightness(0.82);
+    /* Monochrome footage keeps the scholarly palette */
+    filter: grayscale(1) contrast(1.04) brightness(0.96);
 }
 
-/* Warm cream veil + bottom vignette so type always sits on tone */
+/* Fades the video into the paper background on its left edge and bottom */
 .hero__veil {
     position: absolute;
     inset: 0;
     background:
-        linear-gradient(to top, rgba(12, 10, 8, 0.88) 0%, rgba(12, 10, 8, 0.35) 42%, rgba(12, 10, 8, 0.42) 100%),
-        radial-gradient(120% 90% at 50% 0%, rgba(244, 240, 230, 0.14), transparent 60%);
+        linear-gradient(to right, var(--cream) 0%, rgba(251, 251, 248, 0.6) 22%, rgba(251, 251, 248, 0) 55%),
+        linear-gradient(to top, rgba(28, 43, 58, 0.14), transparent 40%);
 }
 
 /* Fine film grain, cheap and CSS-only */
@@ -508,41 +514,42 @@ a {
 .hero__inner {
     position: relative;
     width: 100%;
-    padding-bottom: clamp(56px, 8vw, 96px);
-    padding-top: calc(var(--header-h) + 40px);
-    color: var(--on-ink);
+    color: var(--ink);
+    max-width: calc(var(--shell) + 2 * var(--gutter));
 }
 
 .hero__eyebrow {
-    color: rgba(239, 234, 223, 0.7);
+    color: var(--accent);
+    font-weight: 600;
     max-width: 520px;
     margin-bottom: 28px;
 }
 
 .hero__eyebrow::after {
-    background: rgba(239, 234, 223, 0.28);
+    background: var(--rule);
 }
 
 .hero h1 {
-    font-size: clamp(46px, 8.2vw, 116px);
-    line-height: 0.94;
-    letter-spacing: -0.035em;
+    font-size: clamp(44px, 6.4vw, 92px);
+    line-height: 1.0;
+    letter-spacing: -0.03em;
     font-weight: 300;
-    color: var(--on-ink);
-    max-width: 15ch;
+    color: var(--ink);
+    max-width: 14ch;
 }
 
 .hero h1 em {
     font-style: italic;
+    color: var(--accent);
     font-variation-settings: 'SOFT' 40, 'WONK' 1;
 }
 
 .hero__sub {
     margin-top: 30px;
-    max-width: 54ch;
+    max-width: 50ch;
     font-size: clamp(15px, 1.5vw, 18px);
     line-height: 1.75;
-    color: rgba(239, 234, 223, 0.78);
+    color: var(--ink-2);
 }
 
 .hero__actions {
@@ -553,10 +560,21 @@ a {
     align-items: center;
 }
 
+.hero__actions .btn--light {
+    border-color: var(--ink);
+    color: var(--ink);
+}
+
+.hero__actions .btn--light:hover {
+    background: var(--ink);
+    color: var(--on-ink);
+    border-color: var(--ink);
+}
+
 .hero__foot {
-    margin-top: clamp(48px, 7vw, 80px);
+    margin-top: clamp(40px, 6vw, 64px);
     padding-top: 22px;
-    border-top: 1px solid rgba(239, 234, 223, 0.18);
+    border-top: 1px solid var(--rule);
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -565,13 +583,14 @@ a {
     font-size: 10.5px;
     letter-spacing: 0.18em;
     text-transform: uppercase;
-    color: rgba(239, 234, 223, 0.5);
+    color: var(--ink-3);
+    max-width: 560px;
 }
 
 .sound-btn {
     background: none;
-    border: 1px solid rgba(239, 234, 223, 0.35);
-    color: rgba(239, 234, 223, 0.8);
+    border: 1px solid var(--rule);
+    color: var(--ink-2);
     font-family: var(--font-sans);
     font-size: 10.5px;
     letter-spacing: 0.18em;
@@ -582,8 +601,9 @@ a {
 }
 
 .sound-btn:hover {
-    background: var(--on-ink);
-    color: var(--ink);
+    background: var(--ink);
+    color: var(--on-ink);
+    border-color: var(--ink);
 }
 
 .scroll-cue {
@@ -597,7 +617,7 @@ a {
     font-size: 9.5px;
     letter-spacing: 0.22em;
     text-transform: uppercase;
-    color: rgba(239, 234, 223, 0.45);
+    color: var(--ink-4);
     writing-mode: vertical-rl;
 }
 
@@ -605,7 +625,7 @@ a {
     content: "";
     width: 1px;
     height: 54px;
-    background: linear-gradient(to bottom, rgba(239, 234, 223, 0.5), transparent);
+    background: linear-gradient(to bottom, var(--ink-4), transparent);
     animation: cue 2.4s var(--ease) infinite;
 }
 
@@ -807,8 +827,8 @@ a {
     left: 0;
     top: -1px;
     width: 0;
-    height: 1px;
-    background: var(--ink);
+    height: 2px;
+    background: var(--accent);
     transition: width 0.6s var(--ease);
 }
 
@@ -994,7 +1014,7 @@ a {
     width: 6px;
     height: 6px;
     border-radius: 50%;
-    background: var(--ink);
+    background: var(--accent);
     animation: pip 2.4s var(--ease) infinite;
 }
 
@@ -1420,7 +1440,8 @@ a.entry:hover {
    ============================================================ */
 
 .site-footer {
-    background: var(--cream-2);
+    background: var(--ink);
+    color: var(--on-ink);
     border-top: 1px solid var(--rule);
     padding: clamp(56px, 7vw, 88px) 0 34px;
 }
@@ -1441,7 +1462,7 @@ a.entry:hover {
     margin-top: 14px;
     font-size: 14.5px;
     line-height: 1.75;
-    color: var(--ink-2);
+    color: var(--on-ink-mute);
     max-width: 34ch;
 }
 
@@ -1451,7 +1472,7 @@ a.entry:hover {
     font-weight: 500;
     letter-spacing: 0.2em;
     text-transform: uppercase;
-    color: var(--ink-3);
+    color: var(--on-ink-mute);
     margin-bottom: 16px;
 }
 
@@ -1468,12 +1489,12 @@ a.entry:hover {
 .footer-col a,
 .footer-col span {
     font-size: 14.5px;
-    color: var(--ink-2);
+    color: rgba(242, 239, 231, 0.82);
     transition: color 0.3s var(--ease);
 }
 
 .footer-col a:hover {
-    color: var(--ink);
+    color: var(--on-ink);
     text-decoration: underline;
     text-underline-offset: 4px;
 }
@@ -1481,7 +1502,7 @@ a.entry:hover {
 .footer-base {
     margin-top: clamp(44px, 6vw, 72px);
     padding-top: 22px;
-    border-top: 1px solid var(--rule);
+    border-top: 1px solid rgba(242, 239, 231, 0.18);
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
@@ -1489,7 +1510,7 @@ a.entry:hover {
     font-size: 11px;
     letter-spacing: 0.1em;
     text-transform: uppercase;
-    color: var(--ink-3);
+    color: var(--on-ink-mute);
 }
 
 /* ============================================================
@@ -1749,8 +1770,17 @@ a.entry:hover {
         display: none;
     }
 
+    .hero {
+        min-height: auto;
+    }
+
+    .hero__media {
+        display: none;
+    }
+
     .hero__inner {
         padding-top: calc(var(--header-h) + 72px);
+        padding-bottom: 72px;
     }
 
     .footer-grid {
